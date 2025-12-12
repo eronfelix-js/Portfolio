@@ -37,6 +37,16 @@ export function Projects() {
       liveUrl: "#",
     },
     {
+      title: "Kafka Boleto-Api",
+      isLive: false,
+      description: "Um sistema de processamento de boletos em tempo real utilizando Apache Kafka para mensageria assíncrona e Apache Avro para serialização de dados.",
+      image: "/placeholder.svg?height=200&width=300",
+      technologies: ["Java", "Apache Kafka", "Apache Avro", "Docker", "Docker-compose", "Control center"],
+      highlights: ["Microserviço", "APache Kafka", "Deploy AWS"],
+      githubUrl: "https://github.com/eronfelix-js/Kafka-boleto-api",
+      liveUrl: "#",
+    },
+    {
       title: "Basket API",
       isLive: false,
       description: "API de carrinho de compras com MongoDB e Redis. Cache de sessões e performance otimizada.",
