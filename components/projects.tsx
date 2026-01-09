@@ -27,6 +27,16 @@ export function Projects() {
       liveUrl: "#",
     },
     {
+      title: "Kafka Boleto-Api",
+      isLive: false,
+      description: "Elifoot é uma API REST desenvolvida em Spring Boot que fornece funcionalidades para gerenciamento de clubes de futebol, estádios, jogadores e usuários. O projeto utiliza autenticação JWT e controle de acesso baseado em escopos para garantir a segurança das operações.",
+      image: "/placeholder.svg?height=200&width=300",
+      technologies: ["Java", "Spring","Securiry","JUnit","TestConteiners","Postgres","MapStruct"],
+      highlights: ["Java", "OAuth2", "Testes"],
+      githubUrl: "https://github.com/eronfelix-js/Elifoot-backend",
+      liveUrl: "#",
+    },
+    {
       title: "User Email Send",
       isLive: false,
       description: "Microserviço de envio de emails com RabbitMQ, demonstrando arquitetura de mensageria e comunicação assíncrona.",
